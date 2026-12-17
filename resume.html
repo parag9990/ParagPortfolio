@@ -14,14 +14,17 @@
     <title>Résumé | Parag Gulati</title>
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <style>
-      :root { font-family: Arial, Helvetica, sans-serif; color: #1b2730; background: #f2f7f4; }
+      :root { font-family: Arial, Helvetica, sans-serif; color: #1b2730; background: #f0f9ff; }
       * { box-sizing: border-box; }
       body { margin: 0; line-height: 1.48; font-size: 14px; }
-      a { color: #126971; text-underline-offset: 2px; }
-      a:focus-visible { outline: 2px solid #126971; outline-offset: 3px; }
+      a { color: #17658f; text-underline-offset: 2px; }
+      a:focus-visible { outline: 2px solid #17658f; outline-offset: 3px; }
       .toolbar { max-width: 860px; margin: 26px auto 16px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; align-items: center; }
       .toolbar a { font-size: 13px; font-weight: 700; text-decoration: none; }
-      .toolbar .download { padding: 9px 13px; color: white; background: #126971; border-radius: 3px; }
+      .toolbar .download { padding: 9px 13px; color: white; background: #17658f; border-radius: 9px; transition: background-color .2s, transform .2s; }
+      .toolbar .download:hover { background: #125477; transform: translateY(-2px); }
+      .toolbar a:not(.download):hover { text-decoration: underline; }
+      @media (prefers-reduced-motion: reduce) { .toolbar .download { transition: none; } .toolbar .download:hover { transform: none; } }
       main { max-width: 860px; margin: 0 auto 45px; padding: 48px 54px 56px; background: white; box-shadow: 0 15px 45px #1b273012; }
       header { padding-bottom: 17px; border-bottom: 2px solid #1b2730; }
       h1, h2, h3, p { margin-top: 0; }
