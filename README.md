@@ -1,31 +1,11 @@
-# Parag Gulati — Backend Engineer Portfolio
+# Parag Gulati — Design 02
 
-A fast, static portfolio and ATS-friendly résumé for Parag Gulati. The portfolio covers seven MultiTV Tech Solutions project areas and a separate AI-assisted MCA e-commerce major project.
+Standalone sky-blue portfolio. This branch includes seven professional projects and a separate personal/academic MCA e-commerce project.
 
-**Live site:** https://parag9990.github.io/ParagPortfolio/
+## Preview
 
-## Preview locally
+Serve this branch’s root with any static web server, for example `python3 -m http.server 8000`. No build step or dependencies are required. Both the portfolio and résumé are available from the site root, and the PDF is served at its existing filename.
 
-From the repository root:
+## Hosting
 
-```sh
-python3 -m http.server 8000
-```
-
-Open `http://localhost:8000/`. No build step or dependencies are required.
-
-## GitHub Pages publishing
-
-The repository publishes from the `main` branch, `/(root)` folder. Pushes to `main` update the live site automatically.
-
-## Edit content
-
-- `index.html` — portfolio copy and case studies
-- `styles.css` — visual design and responsive layout
-- `resume.html` — accessible, print-friendly résumé
-- `Parag-Gulati-Backend-Engineer-Resume.pdf` — official Jobs-folder résumé PDF (same public download URL)
-- `parag-gulati-avatar.png` — portrait from Parag's public GitHub profile
-- `social-preview.jpg` — social sharing preview image
-- `sitemap.xml` and `robots.txt` — search discovery files
-
-Project facts and metrics are based on the résumé supplied by Parag. The case studies describe his contributions rather than claiming ownership of entire products.
+Publish only this branch’s root to the assigned standalone hostname. No shared repository folder or other design branch is required. The only cross-site link is the return to the [design directory](https://parag9990.github.io/ParagPortfolio/). To avoid obsolete URLs, deployment-dependent canonical, Open Graph URL/image and sitemap entries are omitted. Add them only after the final hostname is verified.
