@@ -1,6 +1,6 @@
 # Parag Gulati — Backend Engineer Portfolio
 
-A fast, static portfolio and ATS-friendly résumé for Parag Gulati. The site highlights five engineering projects from his work at MultiTV Tech Solutions: Kutingg, Momentus, Media-Morph, Art of Living, and Law & Crime.
+A fast, static portfolio and ATS-friendly résumé for Parag Gulati. The portfolio covers seven MultiTV Tech Solutions project areas and a separate AI-assisted MCA e-commerce major project.
 
 **Live site:** https://parag9990.github.io/ParagPortfolio/
 
@@ -23,7 +23,7 @@ The repository publishes from the `main` branch, `/(root)` folder. Pushes to `ma
 - `index.html` — portfolio copy and case studies
 - `styles.css` — visual design and responsive layout
 - `resume.html` — accessible, print-friendly résumé
-- `Parag-Gulati-Backend-Engineer-Resume.pdf` — downloadable, selectable-text résumé
+- `Parag-Gulati-Backend-Engineer-Resume.pdf` — official Jobs-folder résumé PDF (same public download URL)
 - `parag-gulati-avatar.png` — portrait from Parag's public GitHub profile
 - `social-preview.jpg` — social sharing preview image
 - `sitemap.xml` and `robots.txt` — search discovery files
